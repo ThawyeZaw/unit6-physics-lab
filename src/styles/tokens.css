@@ -1,0 +1,74 @@
+/* Minimal Notion/Linear Laboratory Workspace — Edexcel IAL Physics Unit 6 */
+:root {
+  /* Surfaces */
+  --bg-canvas: #FFFFFF;
+  --bg-sidebar: #F8F9FA;
+  --bg-subtle: #F3F4F6;
+  --bg-hover: #F9FAFB;
+  --bg-surface: #FFFFFF;
+  --bg-bench: #0F172A;
+  --bg-bench-panel: #17223B;
+
+  /* Ink */
+  --ink-primary: #111827;
+  --ink-secondary: #4B5563;
+  --ink-muted: #6B7280;
+  --ink-on-dark: #F1F5F9;
+  --ink-muted-dark: #94A3B8;
+
+  /* Hairline Borders */
+  --border: #E5E7EB;
+  --border-strong: #D1D5DB;
+  --border-dark: #28354F;
+
+  /* Primary Workspace Accent */
+  --accent: #0F766E;
+  --accent-hover: #0D5D56;
+  --accent-soft: #F0FDFA;
+  --accent-border: rgba(15, 118, 110, 0.28);
+
+  /* Compatibility aliases for simulation components */
+  --accent-teal: var(--accent);
+  --accent-teal-hover: var(--accent-hover);
+  --accent-teal-soft: var(--accent-soft);
+  --accent-cobalt: #1D4ED8;
+  --accent-cobalt-soft: #EFF6FF;
+
+  /* Restrained Semantic Accents */
+  --sem-amber: #B45309;
+  --sem-amber-bg: #FFFBEB;
+  --sem-amber-border: #FDE68A;
+  --sem-crimson: #B91C1C;
+  --sem-crimson-bg: #FEF2F2;
+  --sem-crimson-border: #FECACA;
+  --sem-emerald: #15803D;
+  --sem-emerald-bg: #F0FDF4;
+  --sem-emerald-border: #BBF7D0;
+
+  --accent-amber: var(--sem-amber);
+  --accent-amber-soft: var(--sem-amber-bg);
+  --accent-crimson: var(--sem-crimson);
+  --accent-crimson-soft: var(--sem-crimson-bg);
+  --accent-emerald: var(--sem-emerald);
+  --accent-emerald-soft: var(--sem-emerald-bg);
+
+  /* Simulation Oscilloscope / Bench Traces */
+  --trace-green: #34D399;
+  --trace-amber: #FBBF24;
+  --trace-cyan: #38BDF8;
+  --trace-red: #F87171;
+
+  /* Typography */
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.04);
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --measure-prose: 72ch;
+}
